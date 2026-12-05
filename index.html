@@ -1,0 +1,1447 @@
+<!DOCTYPE html><html lang="uz" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirsaidbek Turgunov — Web Developer</title>
+  <meta name="description" content="Mirsaidbek — Web Developer, Frontend Developer va Digital Solutions Creator. Zamonaviy web-saytlar, Telegram botlar va raqamli yechimlar.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sapphire-deep': '#091747',
+        'sapphire-mid': '#0D2C8E',
+        'sapphire-card': '#1746A2',
+        'sapphire-accent': '#3B82F6',
+        'sapphire-glow': '#7DB2FF',
+        'sapphire-ice': '#E6F0FF',
+        'light-primary': '#0058BE',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2170E4',
+        'light-on-primary-container': '#FEFCFF',
+        'light-secondary': '#315AB6',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#789DFE',
+        'light-on-secondary-container': '#003182',
+        'light-background': '#FBF8FF',
+        'light-on-background': '#091747',
+        'light-surface': '#FBF8FF',
+        'light-surface-container-low': '#F3F2FF',
+        'light-surface-container': '#ECECFF',
+        'light-surface-container-high': '#E4E7FF',
+        'light-on-surface': '#091747',
+        'light-on-surface-variant': '#424754',
+        'light-outline': '#727785',
+        'light-outline-variant': '#C2C6D6',
+        'dark-primary': '#3B82F6',
+        'dark-on-primary': '#1E1E1E',
+        'dark-primary-container': '#1746A2',
+        'dark-on-primary-container': '#E6F0FF',
+        'dark-secondary': '#7DB2FF',
+        'dark-on-secondary': '#002B73',
+        'dark-secondary-container': '#0D2C8E',
+        'dark-on-secondary-container': '#E6F0FF',
+        'dark-background': '#091747',
+        'dark-on-background': '#E6F0FF',
+        'dark-surface': '#091747',
+        'dark-surface-container-low': '#0B1D5C',
+        'dark-surface-container': '#0D2C8E',
+        'dark-surface-container-high': '#1746A2',
+        'dark-on-surface': '#E6F0FF',
+        'dark-on-surface-variant': '#B8C4FD',
+        'dark-outline': '#7DB2FF',
+        'dark-outline-variant': '#2A4699',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"DM Sans"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'card-hover': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes sapphireShift {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); opacity: 0.45; }
+      50% { transform: translate3d(18px, -14px, 0) scale(1.04); opacity: 0.65; }
+    }
+
+    @keyframes portraitGlowMove {
+      0%, 100% { transform: translate3d(-6px, 4px, 0) scale(1); opacity: 0.55; }
+      50% { transform: translate3d(8px, -8px, 0) scale(1.06); opacity: 0.85; }
+    }
+
+    @keyframes particleFloat {
+      0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.35; }
+      50% { transform: translate3d(6px, -14px, 0); opacity: 0.75; }
+    }
+
+    @keyframes heroFadeUp {
+      0% { opacity: 0; transform: translate3d(0, 16px, 0); }
+      100% { opacity: 1; transform: translate3d(0, 0, 0); }
+    }
+
+    @keyframes portraitEnter {
+      0% { opacity: 0; transform: scale(0.97) translate3d(0, 12px, 0); }
+      100% { opacity: 1; transform: scale(1) translate3d(0, 0, 0); }
+    }
+
+    @keyframes techMarquee {
+      0% { transform: translate3d(0, 0, 0); }
+      100% { transform: translate3d(-50%, 0, 0); }
+    }
+
+    .animate-sapphire-glow {
+      animation: sapphireShift 12s ease-in-out infinite;
+    }
+
+    .animate-portrait-glow {
+      animation: portraitGlowMove 8s ease-in-out infinite;
+    }
+
+    .animate-particle {
+      animation: particleFloat 7s ease-in-out infinite;
+    }
+
+    .hero-stagger-1 { animation: heroFadeUp 0.6s cubic-bezier(0.2, 0, 0, 1) 0.05s both; }
+    .hero-stagger-2 { animation: heroFadeUp 0.65s cubic-bezier(0.2, 0, 0, 1) 0.14s both; }
+    .hero-stagger-3 { animation: heroFadeUp 0.65s cubic-bezier(0.2, 0, 0, 1) 0.24s both; }
+    .hero-stagger-4 { animation: heroFadeUp 0.65s cubic-bezier(0.2, 0, 0, 1) 0.34s both; }
+    .hero-portrait-enter { animation: portraitEnter 0.8s cubic-bezier(0.2, 0, 0, 1) 0.2s both; }
+
+    .nav-link {
+      position: relative;
+      padding-bottom: 4px;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 2px;
+      background-color: #7DB2FF;
+      transform: scaleX(0);
+      transform-origin: right;
+      transition: transform 220ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: techMarquee 36s linear 1.5s infinite;
+    }
+
+    .marquee-wrapper:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+      transition: opacity 0.55s cubic-bezier(0.2, 0, 0, 1), transform 0.55s cubic-bezier(0.2, 0, 0, 1);
+    }
+
+    .reveal.reveal-pending {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0);
+    }
+
+    .reveal.reveal-pending.is-visible {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-sapphire-glow,
+      .animate-portrait-glow,
+      .animate-particle,
+      .hero-stagger-1,
+      .hero-stagger-2,
+      .hero-stagger-3,
+      .hero-stagger-4,
+      .hero-portrait-enter,
+      .marquee-track {
+        animation: none !important;
+      }
+      .reveal,
+      .reveal.reveal-pending,
+      .nav-link::after {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    /* ===== Qo'shimcha animatsiyalar (add-on) ===== */
+    #scroll-progress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 100%;
+      z-index: 60; pointer-events: none;
+      background: linear-gradient(90deg, #3B82F6, #7DB2FF, #E6F0FF);
+      transform: scaleX(0); transform-origin: left;
+      box-shadow: 0 0 10px rgba(125,178,255,.6);
+    }
+
+    /* Kartalar ketma-ket paydo bo'lishi */
+    .st-item { transition: opacity .6s cubic-bezier(.2,0,0,1), transform .6s cubic-bezier(.2,0,0,1); transition-delay: var(--st-delay, 0ms); }
+    .st-item.st-pending { opacity: 0; transform: translate3d(0, 28px, 0) scale(.97); }
+    .st-item.st-pending.st-in { opacity: 1; transform: none; }
+
+    /* Sarlavha ostidagi chiziq chizilishi */
+    .title-line { position: relative; }
+    .title-line::after {
+      content: ""; display: block; height: 3px; width: 56px; margin-top: 10px; border-radius: 9999px;
+      background: linear-gradient(90deg, #3B82F6, #7DB2FF);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .8s cubic-bezier(.2,0,0,1) .25s;
+    }
+    .title-line.tl-in::after { transform: scaleX(1); }
+
+    /* Tugmalarda yaltirash (shimmer) */
+    .shine { position: relative; overflow: hidden; isolation: isolate; }
+    .shine::before {
+      content: ""; position: absolute; top: 0; left: -75%; width: 50%; height: 100%; z-index: -1;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,.35), transparent);
+      transform: skewX(-20deg); transition: left .7s ease;
+    }
+    .shine:hover::before { left: 130%; }
+
+    /* 3D tilt kartalar */
+    .tilt-card { transform-style: preserve-3d; will-change: transform; }
+    .tilt-card.tilting { transition: transform .08s linear, box-shadow .25s ease; }
+    .tilt-card.tilt-reset { transition: transform .5s cubic-bezier(.2,0,0,1), box-shadow .25s ease; }
+
+    /* Xizmat va aloqa ikonkalari yengil suzishi */
+    @keyframes iconBob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    .icon-bob { animation: iconBob 3.6s ease-in-out infinite; animation-delay: var(--bob-delay, 0s); }
+
+    /* "Loyihalar uchun ochiq" nuqtasi pulsi */
+    @keyframes dotPulse {
+      0% { box-shadow: 0 0 0 0 rgba(125,178,255,.65); }
+      70% { box-shadow: 0 0 0 9px rgba(125,178,255,0); }
+      100% { box-shadow: 0 0 0 0 rgba(125,178,255,0); }
+    }
+    .dot-pulse { animation: dotPulse 2s ease-out infinite; }
+
+    /* Bosh sarlavhada gradient yaltirash */
+    @keyframes gradientSweep { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+    .hero-name-sweep {
+      background-image: linear-gradient(90deg, currentColor 0%, #7DB2FF 25%, currentColor 50%);
+      background-size: 200% auto; -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientSweep 6s linear infinite;
+    }
+
+    /* Portret uchun parallax */
+    #hero-portrait-wrap { transition: transform .25s ease-out; will-change: transform; }
+
+    /* Menyuda faol bo'lim */
+    .nav-link.is-active { color: #7DB2FF !important; }
+    .nav-link.is-active::after { transform: scaleX(1); transform-origin: left; }
+
+    @media (prefers-reduced-motion: reduce) {
+      #scroll-progress, .title-line::after, .shine::before, .icon-bob, .dot-pulse, .hero-name-sweep { animation: none !important; transition: none !important; }
+      .st-item, .st-item.st-pending { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .title-line::after { transform: scaleX(1); }
+      .hero-name-sweep { -webkit-text-fill-color: currentColor; background: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased selection:bg-sapphire-accent selection:text-sapphire-ice overflow-x-hidden pb-24 transition-colors duration-surface-enter">
+
+  <div class="relative min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle Ambient Royal Sapphire Lighting (Dark Mode) -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden z-0 hidden dark:block">
+      <div class="absolute -top-32 -left-24 w-96 h-96 rounded-full bg-sapphire-accent/15 blur-3xl animate-sapphire-glow"></div>
+      <div class="absolute top-1/3 -right-24 w-96 h-96 rounded-full bg-sapphire-mid/35 blur-3xl animate-sapphire-glow" style="animation-delay: -5s;"></div>
+    </div>
+
+    <!-- Sticky Minimalist Header -->
+    <header id="site-header" class="sticky top-0 z-40 w-full backdrop-blur-md bg-light-surface/90 dark:bg-sapphire-deep/85 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/50 transition-all duration-surface-enter ease-surface-enter">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+
+        <!-- Left: Minimal "M" Logo + MIRSAIDBEK -->
+        <a href="#home" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sapphire-glow rounded-md active:scale-95 transition-transform duration-state-change">
+          <div class="w-10 h-10 rounded-md bg-light-primary dark:bg-sapphire-card border border-sapphire-glow/40 flex items-center justify-center shadow-md shadow-sapphire-accent/20 group-hover:border-sapphire-glow group-hover:scale-105 transition-all duration-state-change">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M4.5 18.5V5.5L12 13L19.5 5.5V18.5" stroke="#E6F0FF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg tracking-tight text-light-on-surface dark:text-sapphire-ice">MIRSAIDBEK</span>
+        </a>
+
+        <!-- Center: Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#home" data-i18n="nav.home" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors duration-state-change">Bosh sahifa</a>
+          <a href="#projects" data-i18n="nav.projects" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors duration-state-change">Loyihalar</a>
+          <a href="#technologies" data-i18n="nav.technologies" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors duration-state-change">Texnologiyalar</a>
+          <a href="#services" data-i18n="nav.services" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors duration-state-change">Xizmatlar</a>
+          <a href="#contact" data-i18n="nav.contact" class="nav-link font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors duration-state-change">Aloqa</a>
+        </nav>
+
+        <!-- Right: Language Switcher + Dark/Light Toggle + Mobile Menu -->
+        <div class="flex items-center gap-gutter-sm">
+          <div role="group" aria-label="Language switcher" class="flex items-center p-1 rounded-full bg-light-surface-container dark:bg-sapphire-mid/80 border border-light-outline-variant dark:border-dark-outline-variant">
+            <button type="button" data-lang-btn="uz" aria-pressed="true" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm transition-all duration-state-change active:scale-95 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+              <span data-design-text-token="label-sm">UZ</span>
+            </button>
+            <button type="button" data-lang-btn="ru" aria-pressed="false" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm transition-all duration-state-change active:scale-95 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-sapphire-ice">
+              <span data-design-text-token="label-sm">RU</span>
+            </button>
+            <button type="button" data-lang-btn="en" aria-pressed="false" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm transition-all duration-state-change active:scale-95 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-sapphire-ice">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+          </div>
+
+          <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle color theme" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-sapphire-mid/80 border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-sapphire-ice hover:border-sapphire-glow hover:text-sapphire-glow hover:scale-105 active:scale-95 transition-all duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sapphire-glow">
+            <span id="theme-icon" class="material-symbols-outlined text-title-md transition-transform duration-surface-enter ease-surface-enter">light_mode</span>
+          </button>
+
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-sapphire-mid/80 border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-sapphire-ice hover:border-sapphire-glow hover:scale-105 active:scale-95 transition-all duration-state-change">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-title-md">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" class="hidden lg:hidden border-t border-light-outline-variant/60 dark:border-dark-outline-variant/50 bg-light-surface/95 dark:bg-sapphire-deep/95 backdrop-blur-md">
+        <nav aria-label="Mobile Navigation" class="max-w-7xl mx-auto px-gutter-md py-gutter-md flex flex-col gap-gutter-xs">
+          <a href="#home" data-i18n="nav.home" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-sapphire-ice hover:bg-light-surface-container dark:hover:bg-sapphire-mid">Bosh sahifa</a>
+          <a href="#projects" data-i18n="nav.projects" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-sapphire-ice hover:bg-light-surface-container dark:hover:bg-sapphire-mid">Loyihalar</a>
+          <a href="#technologies" data-i18n="nav.technologies" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-sapphire-ice hover:bg-light-surface-container dark:hover:bg-sapphire-mid">Texnologiyalar</a>
+          <a href="#services" data-i18n="nav.services" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-sapphire-ice hover:bg-light-surface-container dark:hover:bg-sapphire-mid">Xizmatlar</a>
+          <a href="#contact" data-i18n="nav.contact" class="mobile-nav-link px-gutter-md py-2.5 rounded-md font-label text-label-lg text-light-on-surface dark:text-sapphire-ice hover:bg-light-surface-container dark:hover:bg-sapphire-mid">Aloqa</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="relative z-10 flex-1">
+
+      <!-- 4. HERO SECTION -->
+      <section id="home" class="relative overflow-hidden py-16 md:py-24 bg-gradient-to-br from-light-surface via-light-surface-container-low to-light-surface-container dark:from-sapphire-deep dark:via-sapphire-mid/55 dark:to-sapphire-deep border-b border-light-outline-variant/40 dark:border-dark-outline-variant/40">
+        <!-- Subtle Mouse-Follow Royal Sapphire Spotlight -->
+        <div id="hero-spotlight" aria-hidden="true" class="pointer-events-none absolute -top-48 -left-48 w-96 h-96 rounded-full bg-sapphire-accent/15 blur-3xl opacity-0 transition-opacity duration-surface-enter hidden dark:block"></div>
+
+        <!-- Subtle Floating Blue Particles -->
+        <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden hidden dark:block">
+          <span class="absolute top-16 left-12 w-1.5 h-1.5 rounded-full bg-sapphire-glow/50 animate-particle"></span>
+          <span class="absolute top-1/3 left-1/2 w-2 h-2 rounded-full bg-sapphire-accent/40 animate-particle" style="animation-delay: -2.5s;"></span>
+          <span class="absolute bottom-20 left-1/4 w-1.5 h-1.5 rounded-full bg-sapphire-glow/45 animate-particle" style="animation-delay: -4.5s;"></span>
+          <span class="absolute top-24 right-1/3 w-1 h-1 rounded-full bg-sapphire-ice/50 animate-particle" style="animation-delay: -1.5s;"></span>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- Status + Role Label -->
+            <div class="hero-stagger-1 flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-card/70 border border-sapphire-glow/35 text-light-on-secondary-container dark:text-sapphire-ice font-label text-label-sm uppercase tracking-wider">
+                <span class="material-symbols-outlined text-body-md text-light-primary dark:text-sapphire-glow" aria-hidden="true">code</span>
+                <span data-design-text-token="label-sm" data-i18n="hero.role">WEB DEVELOPER &amp; FRONTEND DEVELOPER</span>
+              </span>
+
+              <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container dark:bg-sapphire-mid/70 border border-light-outline-variant dark:border-sapphire-glow/25 font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">
+                <span class="w-2 h-2 rounded-full bg-sapphire-accent dark:bg-sapphire-glow"></span>
+                <span data-i18n="hero.status">Loyihalar uchun ochiq</span>
+              </span>
+            </div>
+
+            <!-- Introduction & Main Heading -->
+            <div class="hero-stagger-2 flex flex-col gap-gutter-sm">
+              <p class="font-title text-title-md text-light-primary dark:text-sapphire-glow">
+                <span data-i18n="hero.intro">Salom, men Mirsaidbek Turgunov</span>
+              </p>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" data-i18n="hero.heading" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-sapphire-ice text-balance">Mirsaidbek Turgunov</h1>
+            </div>
+
+            <!-- Description -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" data-i18n="hero.description" class="hero-stagger-3 font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">Zamonaviy web-saytlar, Telegram botlar va raqamli yechimlar yarataman.</p>
+
+            <!-- CTA Buttons -->
+            <div class="hero-stagger-4 flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="group/btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg font-medium shadow-lg shadow-sapphire-accent/25 hover:shadow-xl hover:shadow-sapphire-accent/40 hover:bg-sapphire-glow hover:-translate-y-0.5 hover:scale-[1.02] active:scale-[0.98] transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sapphire-glow">
+                <span class="material-symbols-outlined text-title-md group-hover/btn:scale-110 transition-transform duration-state-change" aria-hidden="true">grid_view</span>
+                <span data-design-text-token="label-lg" data-i18n="hero.ctaProjects">Loyihalarimni ko‘rish</span>
+              </a>
+
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="group/btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-card/65 backdrop-blur-md border border-light-outline-variant dark:border-sapphire-glow/35 text-light-on-surface dark:text-sapphire-ice font-label text-label-lg font-medium hover:border-sapphire-glow hover:bg-light-surface-container-high dark:hover:bg-sapphire-card/90 hover:-translate-y-0.5 hover:scale-[1.02] active:scale-[0.98] transition-all duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sapphire-glow">
+                <span class="material-symbols-outlined text-title-md group-hover/btn:translate-x-0.5 transition-transform duration-state-change" aria-hidden="true">arrow_forward</span>
+                <span data-design-text-token="label-lg" data-i18n="hero.ctaContact">Bog‘lanish</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Professional Developer Portrait Photograph -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-md hero-portrait-enter">
+              <!-- Slowly Moving Royal Sapphire Glow Behind Portrait -->
+              <div aria-hidden="true" class="absolute -inset-4 rounded-xl bg-sapphire-accent/25 dark:bg-sapphire-accent/35 blur-2xl animate-portrait-glow"></div>
+
+              <!-- Portrait Frame -->
+              <div class="group relative rounded-lg overflow-hidden border border-light-outline-variant dark:border-sapphire-glow/40 bg-light-surface-container dark:bg-sapphire-mid shadow-2xl shadow-sapphire-deep/60 aspect-[3/4]">
+                <img src="images/mirsaidbek.png" alt="Mirsaidbek — Web Developer &amp; Frontend Developer" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter">
+                <div aria-hidden="true" class="pointer-events-none absolute inset-0 bg-gradient-to-t from-sapphire-deep/45 via-transparent to-transparent"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. ABOUT SECTION -->
+      <section id="about" class="py-16 md:py-24 reveal">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left: Editorial Visual -->
+          <div class="lg:col-span-5">
+            <div class="relative rounded-lg overflow-hidden border border-light-outline-variant dark:border-sapphire-glow/30 bg-light-surface-container dark:bg-sapphire-card/50 shadow-xl shadow-sapphire-deep/30 aspect-[4/3]">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqajFwUUA9qYaF6qPT1GlYQN_hnmyN5S6Q5dsAf_oqZcmHY7jf3XtcX4FHaCClO5b0CZwyKLig9SfVGgE1zfQVKac3uQVYuOLrfCPmq3wKiYlEkBbQftI7ifu_a2ejrZhrJljwMderqNKOy99mD5xZw-F0b3dajaLieTyzcj_0NLaDJh4NAQWf-QfrmfMmT14qdpGKXI5zAek2UVd_9rcKRSC0GNqCp_2ORLOjEDNvNxt0wz2L8s6vNS8FxbNEXxwMz54" alt="Mirsaidbek modern workspace" class="w-full h-full object-cover">
+            </div>
+          </div>
+
+          <!-- Right: Editorial Introduction -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" data-i18n="about.eyebrow" class="font-label text-label-sm uppercase tracking-wider text-light-primary dark:text-sapphire-glow">SHAXSIY BREND</span>
+            <h2 data-design-text-token="headline-lg" data-i18n="about.title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-sapphire-ice">Men haqimda</h2>
+
+            <p data-design-text-token="body-lg" data-i18n="about.p1" class="font-body text-body-lg text-light-on-surface dark:text-sapphire-ice max-w-prose text-pretty">
+              Men Mirsaidbek — zamonaviy raqamli mahsulotlar va interfeyslar yaratishga ixtisoslashgan Web va Frontend dasturchiman. Har bir loyihada toza kod, estetik aniqlik va biznes maqsadlariga xizmat qiluvchi funksionallikni birlashtiraman.
+            </p>
+            <p data-design-text-token="body-md" data-i18n="about.p2" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+              Frontend ishlanmalar bilan bir qatorda, korporativ hujjatlar, tahliliy jadvallar, taqdimotlar, Telegram botlar hamda kompyuter va raqamli xizmatlar orqali mijozlarning kundalik va biznes jarayonlarini soddalashtiraman.
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+              <div class="p-gutter-md rounded-md bg-light-surface-container dark:bg-sapphire-card/50 border border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-i18n="about.pillar1Title" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Frontend</p>
+                <p data-i18n="about.pillar1Desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Tezkor va moslashuvchan UI</p>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container dark:bg-sapphire-card/50 border border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-i18n="about.pillar2Title" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Avtomatlashtirish</p>
+                <p data-i18n="about.pillar2Desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Telegram bot va tizimlar</p>
+              </div>
+              <div class="p-gutter-md rounded-md bg-light-surface-container dark:bg-sapphire-card/50 border border-light-outline-variant dark:border-dark-outline-variant">
+                <p data-i18n="about.pillar3Title" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Raqamli xizmat</p>
+                <p data-i18n="about.pillar3Desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Hujjat, jadval va taqdimotlar</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 6. PROJECTS SECTION (3 Cards) -->
+      <section id="projects" class="py-16 md:py-24 bg-light-surface-container-low dark:bg-sapphire-mid/30 border-y border-light-outline-variant/50 dark:border-dark-outline-variant/40 reveal">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" data-i18n="projects.eyebrow" class="font-label text-label-sm uppercase tracking-wider text-light-primary dark:text-sapphire-glow">PORTFOLIO NAMUNALARI</span>
+              <h2 data-design-text-token="headline-lg" data-i18n="projects.title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-sapphire-ice">Loyihalarim</h2>
+            </div>
+            <p data-design-text-token="body-md" data-i18n="projects.subtitle" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md text-pretty">
+              Biznes va foydalanuvchilar uchun mo‘ljallangan zamonaviy web-saytlar, botlar va raqamli interfeys namunalari.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Project 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between rounded-lg overflow-hidden bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/75 hover:-translate-y-1 shadow-xl shadow-sapphire-deep/25 transition-all duration-card-hover ease-card-hover">
+              <div>
+                <div class="aspect-video w-full overflow-hidden relative flex flex-col items-center justify-center gap-2 text-white" style="background:linear-gradient(135deg,#0b1d4d,#2563EB)">
+                  <div class="absolute inset-0 opacity-30" style="background:radial-gradient(circle at 80% 10%,#fff6,transparent 45%)"></div>
+                  <span class="material-symbols-outlined relative" style="font-size:56px;width:56px;height:56px" aria-hidden="true">deployed_code</span>
+                  <span class="relative font-headline text-title-lg tracking-tight">NEXORA SaaS</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-sapphire-ice">NEXORA SaaS</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">Loyihalar, daromad va jamoa ishini bitta panelda boshqaruvchi SaaS platforma: login, Kanban, Admin panel va animatsiyalar bilan.</p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs"><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">HTML5</span><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">Tailwind CSS</span><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">JavaScript</span></div>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center gap-gutter-sm border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+                <a href="https://nexora-sandy-pi-44.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg font-medium hover:bg-sapphire-glow transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg" data-i18n="projects.liveDemo">Live Demo</span>
+                </a>
+              </footer>
+            </article>
+            <!-- Project 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between rounded-lg overflow-hidden bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/75 hover:-translate-y-1 shadow-xl shadow-sapphire-deep/25 transition-all duration-card-hover ease-card-hover">
+              <div>
+                <div class="aspect-video w-full overflow-hidden relative flex flex-col items-center justify-center gap-2 text-white" style="background:linear-gradient(135deg,#053b3a,#10b981)">
+                  <div class="absolute inset-0 opacity-30" style="background:radial-gradient(circle at 80% 10%,#fff6,transparent 45%)"></div>
+                  <span class="material-symbols-outlined relative" style="font-size:56px;width:56px;height:56px" aria-hidden="true">school</span>
+                  <span class="relative font-headline text-title-lg tracking-tight">EDUFLOW Learning</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-sapphire-ice">EDUFLOW Learning</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">Kurslar, darslar va o‘quv jarayonini kuzatish uchun zamonaviy onlayn ta’lim platformasi.</p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs"><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">HTML5</span><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">Tailwind CSS</span><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">UI/UX</span></div>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center gap-gutter-sm border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+                <a href="https://stitchnexorasaasmanagementplatform.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg font-medium hover:bg-sapphire-glow transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg" data-i18n="projects.liveDemo">Live Demo</span>
+                </a>
+              </footer>
+            </article>
+            <!-- Project 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="group h-full flex flex-col justify-between rounded-lg overflow-hidden bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/75 hover:-translate-y-1 shadow-xl shadow-sapphire-deep/25 transition-all duration-card-hover ease-card-hover">
+              <div>
+                <div class="aspect-video w-full overflow-hidden relative flex flex-col items-center justify-center gap-2 text-white" style="background:linear-gradient(135deg,#2a1065,#8b5cf6)">
+                  <div class="absolute inset-0 opacity-30" style="background:radial-gradient(circle at 80% 10%,#fff6,transparent 45%)"></div>
+                  <span class="material-symbols-outlined relative" style="font-size:56px;width:56px;height:56px" aria-hidden="true">forum</span>
+                  <span class="relative font-headline text-title-lg tracking-tight">CONNECT Social</span>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface dark:text-sapphire-ice">CONNECT Social</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">Lenta, postlar va muloqot imkoniyatlariga ega premium ijtimoiy tarmoq interfeysi.</p>
+                  <div class="flex flex-wrap gap-gutter-xs pt-gutter-xs"><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">HTML5</span><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">Tailwind CSS</span><span class="font-label text-label-sm px-2.5 py-1 rounded-full bg-light-secondary-container/40 dark:bg-sapphire-mid/80 text-light-on-secondary-container dark:text-sapphire-ice border border-sapphire-glow/25">Social UI</span></div>
+                </div>
+              </div>
+              <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm flex items-center gap-gutter-sm border-t border-light-outline-variant/50 dark:border-dark-outline-variant/50">
+                <a href="https://stitchconnectpremiumsocialplatform.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg font-medium hover:bg-sapphire-glow transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+                  <span data-design-text-token="label-lg" data-i18n="projects.liveDemo">Live Demo</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. TECHNOLOGIES SECTION -->
+      <section id="technologies" class="py-16 md:py-24 reveal">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg mb-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" data-i18n="tech.eyebrow" class="font-label text-label-sm uppercase tracking-wider text-light-primary dark:text-sapphire-glow">TEXNOLOGIK STEK</span>
+            <h2 data-design-text-token="headline-lg" data-i18n="tech.title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-sapphire-ice">Texnologiyalar</h2>
+          </div>
+          <p data-design-text-token="body-md" data-i18n="tech.subtitle" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md text-pretty">
+            Loyihalarni tezkor, ishonchli va estetik jihatdan mukammal darajada amalga oshirishda foydalaniladigan asosiy vositalar.
+          </p>
+        </div>
+
+        <!-- Minimal Horizontal Infinite Carousel -->
+        <div class="marquee-wrapper relative w-full overflow-hidden py-gutter-sm">
+          <div class="marquee-track gap-gutter-md px-gutter-md">
+            <!-- Set 1: HTML5, CSS3, JavaScript, React, Git, GitHub, Bootstrap, Tilda, Canva, Figma -->
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3L5.5 19.5L12 21.5L18.5 19.5L20 3H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M16 7.5H8.5L8.8 11.5H15.2L14.7 16L12 16.8L9.3 16L9.1 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">HTML5</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3L5.5 19.5L12 21.5L18.5 19.5L20 3H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M8 7.5H16L15.4 11.5H9.5M15.1 11.5L14.6 16L12 16.8L9.4 16L9.2 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">CSS3</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="3" stroke="currentColor" stroke-width="1.8"></rect><path d="M10 10.5V15.5C10 16.6 9.3 17.2 8.2 17.2C7.6 17.2 7.1 17 6.8 16.6M17 11.2C16.5 10.7 15.8 10.5 15 10.5C13.9 10.5 13.2 11.1 13.2 12C13.2 13.6 17.2 13.3 17.2 15.4C17.2 16.5 16.3 17.2 15 17.2C14 17.2 13.2 16.8 12.7 16.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">JavaScript</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="1.8" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="currentColor" stroke-width="1.4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)" stroke="currentColor" stroke-width="1.4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)" stroke="currentColor" stroke-width="1.4"></ellipse></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">React</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="7" cy="6" r="2.2" stroke="currentColor" stroke-width="1.6"></circle><circle cx="7" cy="18" r="2.2" stroke="currentColor" stroke-width="1.6"></circle><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.6"></circle><path d="M7 8.2V15.8M9.2 17.5C13 17.5 17 15 17 11.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Git</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C7 3 3 7 3 12C3 16 5.6 19.4 9.2 20.6C9.7 20.7 9.8 20.4 9.8 20.1V18.3C7.3 18.8 6.8 17.2 6.8 17.2C6.4 16.2 5.8 15.9 5.8 15.9C5 15.3 5.9 15.3 5.9 15.3C6.8 15.4 7.3 16.2 7.3 16.2C8.1 17.6 9.4 17.2 9.9 17C10 16.4 10.2 16 10.5 15.8C8.5 15.6 6.4 14.8 6.4 11.4C6.4 10.4 6.8 9.6 7.4 9C7.3 8.8 7 7.8 7.5 6.5C7.5 6.5 8.3 6.2 9.9 7.3C10.6 7.1 11.3 7 12 7C12.7 7 13.4 7.1 14.1 7.3C15.7 6.2 16.5 6.5 16.5 6.5C17 7.8 16.7 8.8 16.6 9C17.2 9.6 17.6 10.4 17.6 11.4C17.6 14.8 15.5 15.6 13.5 15.8C13.8 16.1 14.1 16.7 14.1 17.6V20.1C14.1 20.4 14.2 20.7 14.7 20.6C18.4 19.4 21 16 21 12C21 7 17 3 12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">GitHub</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:scale-105 hover:-translate-y-0.5 transition-all duration-card-hover ease-card-hover">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="4" width="17" height="16" rx="3.5" stroke="currentColor" stroke-width="1.8"></rect><path d="M9.5 8.5H12.8C14 8.5 14.8 9.1 14.8 10.1C14.8 11 14.1 11.6 13.1 11.8C14.3 12 15.1 12.7 15.1 13.8C15.1 14.9 14.2 15.5 12.8 15.5H9.5V8.5ZM9.5 11.8H12.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Bootstrap</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow transition-colors duration-state-change">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle><path d="M8 9.5C9.2 8.4 10.8 8.4 12 9.5C13.2 10.6 14.8 10.6 16 9.5M12 10V17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Tilda</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow transition-colors duration-state-change">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle><path d="M15.2 15C14.4 16 13.3 16.5 12 16.5C9.5 16.5 7.5 14.5 7.5 12C7.5 9.5 9.5 7.5 12 7.5C13.4 7.5 14.6 8.1 15.4 9.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Canva</span>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow transition-colors duration-state-change">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9.5 20.5C11.2 20.5 12.5 19.2 12.5 17.5V14.5H9.5C7.8 14.5 6.5 15.8 6.5 17.5C6.5 19.2 7.8 20.5 9.5 20.5ZM6.5 11.5C6.5 9.8 7.8 8.5 9.5 8.5H12.5V14.5H9.5C7.8 14.5 6.5 13.2 6.5 11.5ZM6.5 5.5C6.5 3.8 7.8 2.5 9.5 2.5H12.5V8.5H9.5C7.8 8.5 6.5 7.2 6.5 5.5ZM12.5 2.5H15.5C17.2 2.5 18.5 3.8 18.5 5.5C18.5 7.2 17.2 8.5 15.5 8.5H12.5V2.5ZM18.5 11.5C18.5 13.2 17.2 14.5 15.5 14.5C13.8 14.5 12.5 13.2 12.5 11.5C12.5 9.8 13.8 8.5 15.5 8.5C17.2 8.5 18.5 9.8 18.5 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Figma</span>
+            </div>
+
+            <!-- Set 2 (Duplicate for seamless infinite loop) -->
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><path d="M4 3L5.5 19.5L12 21.5L18.5 19.5L20 3H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M16 7.5H8.5L8.8 11.5H15.2L14.7 16L12 16.8L9.3 16L9.1 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">HTML5</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><path d="M4 3L5.5 19.5L12 21.5L18.5 19.5L20 3H4Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M8 7.5H16L15.4 11.5H9.5M15.1 11.5L14.6 16L12 16.8L9.4 16L9.2 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">CSS3</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="3" stroke="currentColor" stroke-width="1.8"></rect><path d="M10 10.5V15.5C10 16.6 9.3 17.2 8.2 17.2C7.6 17.2 7.1 17 6.8 16.6M17 11.2C16.5 10.7 15.8 10.5 15 10.5C13.9 10.5 13.2 11.1 13.2 12C13.2 13.6 17.2 13.3 17.2 15.4C17.2 16.5 16.3 17.2 15 17.2C14 17.2 13.2 16.8 12.7 16.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">JavaScript</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="1.8" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="9" ry="3.5" stroke="currentColor" stroke-width="1.4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)" stroke="currentColor" stroke-width="1.4"></ellipse><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)" stroke="currentColor" stroke-width="1.4"></ellipse></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">React</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><circle cx="7" cy="6" r="2.2" stroke="currentColor" stroke-width="1.6"></circle><circle cx="7" cy="18" r="2.2" stroke="currentColor" stroke-width="1.6"></circle><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.6"></circle><path d="M7 8.2V15.8M9.2 17.5C13 17.5 17 15 17 11.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Git</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><path d="M12 3C7 3 3 7 3 12C3 16 5.6 19.4 9.2 20.6C9.7 20.7 9.8 20.4 9.8 20.1V18.3C7.3 18.8 6.8 17.2 6.8 17.2C6.4 16.2 5.8 15.9 5.8 15.9C5 15.3 5.9 15.3 5.9 15.3C6.8 15.4 7.3 16.2 7.3 16.2C8.1 17.6 9.4 17.2 9.9 17C10 16.4 10.2 16 10.5 15.8C8.5 15.6 6.4 14.8 6.4 11.4C6.4 10.4 6.8 9.6 7.4 9C7.3 8.8 7 7.8 7.5 6.5C7.5 6.5 8.3 6.2 9.9 7.3C10.6 7.1 11.3 7 12 7C12.7 7 13.4 7.1 14.1 7.3C15.7 6.2 16.5 6.5 16.5 6.5C17 7.8 16.7 8.8 16.6 9C17.2 9.6 17.6 10.4 17.6 11.4C17.6 14.8 15.5 15.6 13.5 15.8C13.8 16.1 14.1 16.7 14.1 17.6V20.1C14.1 20.4 14.2 20.7 14.7 20.6C18.4 19.4 21 16 21 12C21 7 17 3 12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">GitHub</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><rect x="3.5" y="4" width="17" height="16" rx="3.5" stroke="currentColor" stroke-width="1.8"></rect><path d="M9.5 8.5H12.8C14 8.5 14.8 9.1 14.8 10.1C14.8 11 14.1 11.6 13.1 11.8C14.3 12 15.1 12.7 15.1 13.8C15.1 14.9 14.2 15.5 12.8 15.5H9.5V8.5ZM9.5 11.8H12.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Bootstrap</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle><path d="M8 9.5C9.2 8.4 10.8 8.4 12 9.5C13.2 10.6 14.8 10.6 16 9.5M12 10V17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Tilda</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"></circle><path d="M15.2 15C14.4 16 13.3 16.5 12 16.5C9.5 16.5 7.5 14.5 7.5 12C7.5 9.5 9.5 7.5 12 7.5C13.4 7.5 14.6 8.1 15.4 9.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Canva</span>
+            </div>
+            <div aria-hidden="true" class="flex items-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-light-surface-container dark:bg-sapphire-mid border border-light-outline-variant dark:border-dark-outline-variant">
+              <svg class="w-6 h-6 shrink-0 text-light-primary dark:text-sapphire-glow" viewBox="0 0 24 24" fill="none"><path d="M9.5 20.5C11.2 20.5 12.5 19.2 12.5 17.5V14.5H9.5C7.8 14.5 6.5 15.8 6.5 17.5C6.5 19.2 7.8 20.5 9.5 20.5ZM6.5 11.5C6.5 9.8 7.8 8.5 9.5 8.5H12.5V14.5H9.5C7.8 14.5 6.5 13.2 6.5 11.5ZM6.5 5.5C6.5 3.8 7.8 2.5 9.5 2.5H12.5V8.5H9.5C7.8 8.5 6.5 7.2 6.5 5.5ZM12.5 2.5H15.5C17.2 2.5 18.5 3.8 18.5 5.5C18.5 7.2 17.2 8.5 15.5 8.5H12.5V2.5ZM18.5 11.5C18.5 13.2 17.2 14.5 15.5 14.5C13.8 14.5 12.5 13.2 12.5 11.5C12.5 9.8 13.8 8.5 15.5 8.5C17.2 8.5 18.5 9.8 18.5 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+              <span class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Figma</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Separate Vibe Coding Skill Label -->
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg mt-gutter-lg flex justify-center">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container dark:bg-sapphire-mid/70 border border-light-outline-variant dark:border-sapphire-glow/30">
+            <span class="material-symbols-outlined text-title-md text-light-primary dark:text-sapphire-glow" aria-hidden="true">auto_awesome</span>
+            <span class="font-label text-label-lg text-light-on-surface dark:text-sapphire-ice">Vibe Coding</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-i18n="tech.vibeDesc">— Tezkor AI yordamida prototiplash va ishlab chiqish</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. SERVICES SECTION (6 Cards, No Prices) -->
+      <section id="services" class="py-16 md:py-24 bg-light-surface-container-low dark:bg-sapphire-mid/30 border-y border-light-outline-variant/50 dark:border-dark-outline-variant/40 reveal">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" data-i18n="services.eyebrow" class="font-label text-label-sm uppercase tracking-wider text-light-primary dark:text-sapphire-glow">PROFESSIONAL XIZMATLAR</span>
+            <h2 data-design-text-token="headline-lg" data-i18n="services.title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-sapphire-ice">Mening xizmatlarim</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- Service 1: Website Development -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/70 hover:-translate-y-1 shadow-lg shadow-sapphire-deep/20 transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                    <span class="material-symbols-outlined">language</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">WEB</span>
+                </div>
+                <h3 data-design-text-token="title-md" data-i18n="services.s1.title" class="font-headline text-title-md text-light-on-surface dark:text-sapphire-ice">Web-saytlar yaratish</h3>
+                <p data-design-text-token="body-md" data-i18n="services.s1.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Zamonaviy dizayn, tezkor ishlash va barcha qurilmalarga moslashuvchan landing, korporativ hamda web-ilovalarni ishlab chiqish.
+                </p>
+              </div>
+            </article>
+
+            <!-- Service 2: Word Documents & Reports -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/70 hover:-translate-y-1 shadow-lg shadow-sapphire-deep/20 transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                    <span class="material-symbols-outlined">description</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">WORD</span>
+                </div>
+                <h3 data-design-text-token="title-md" data-i18n="services.s2.title" class="font-headline text-title-md text-light-on-surface dark:text-sapphire-ice">Word hujjatlar va hisobotlar</h3>
+                <p data-design-text-token="body-md" data-i18n="services.s2.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Rasmiy xatlar, shartnomalar, tahliliy hisobotlar va yuqori standartdagi formatlangan Word hujjatlarini tayyorlash.
+                </p>
+              </div>
+            </article>
+
+            <!-- Service 3: Excel Tables & Reports -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/70 hover:-translate-y-1 shadow-lg shadow-sapphire-deep/20 transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                    <span class="material-symbols-outlined">table_chart</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">EXCEL</span>
+                </div>
+                <h3 data-design-text-token="title-md" data-i18n="services.s3.title" class="font-headline text-title-md text-light-on-surface dark:text-sapphire-ice">Excel jadvallar va hisobotlar</h3>
+                <p data-design-text-token="body-md" data-i18n="services.s3.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Murakkab formulalar, moliyaviy modellar, avtomatlashtirilgan hisobot jadvallari va tahliliy dashboardlar yaratish.
+                </p>
+              </div>
+            </article>
+
+            <!-- Service 4: Professional Presentations -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/70 hover:-translate-y-1 shadow-lg shadow-sapphire-deep/20 transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                    <span class="material-symbols-outlined">co_present</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">DECKS</span>
+                </div>
+                <h3 data-design-text-token="title-md" data-i18n="services.s4.title" class="font-headline text-title-md text-light-on-surface dark:text-sapphire-ice">Professional taqdimotlar</h3>
+                <p data-design-text-token="body-md" data-i18n="services.s4.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Biznes, startap va himoya loyihalari uchun vizual jihatdan ta’sirchan, zamonaviy slayd-taqdimotlar ishlab chiqish.
+                </p>
+              </div>
+            </article>
+
+            <!-- Service 5: Telegram Bot Development -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/70 hover:-translate-y-1 shadow-lg shadow-sapphire-deep/20 transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                    <span class="material-symbols-outlined">smart_toy</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">BOTS</span>
+                </div>
+                <h3 data-design-text-token="title-md" data-i18n="services.s5.title" class="font-headline text-title-md text-light-on-surface dark:text-sapphire-ice">Telegram botlar yaratish</h3>
+                <p data-design-text-token="body-md" data-i18n="services.s5.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Savdo, buyurtma qabul qilish, ma’lumot almashish va biznes jarayonlarini avtomatlashtiruvchi aqlli Telegram botlar.
+                </p>
+              </div>
+            </article>
+
+            <!-- Service 6: Other Computer & Digital Services -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-md sm:p-gutter-lg rounded-lg bg-light-surface dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow/70 hover:-translate-y-1 shadow-lg shadow-sapphire-deep/20 transition-all duration-card-hover ease-card-hover">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                    <span class="material-symbols-outlined">desktop_windows</span>
+                  </div>
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-ice">DIGITAL</span>
+                </div>
+                <h3 data-design-text-token="title-md" data-i18n="services.s6.title" class="font-headline text-title-md text-light-on-surface dark:text-sapphire-ice">Kompyuter va raqamli xizmatlar</h3>
+                <p data-design-text-token="body-md" data-i18n="services.s6.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                  Dasturiy ta’minotni sozlash, tizimlarni optimallashtirish, texnik maslahatlar va individual raqamli yechimlar.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. CONTACT SECTION (No Form, Clickable Social Cards) -->
+      <section id="contact" class="py-16 md:py-24 reveal">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="label-sm" data-i18n="contact.eyebrow" class="font-label text-label-sm uppercase tracking-wider text-light-primary dark:text-sapphire-glow">ALOQA</span>
+            <h2 data-design-text-token="headline-lg" data-i18n="contact.title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-sapphire-ice">Keling, birgalikda ishlaymiz</h2>
+            <p data-design-text-token="body-md" data-i18n="contact.subtitle" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Yangi loyiha, hamkorlik yoki raqamli xizmatlar bo‘yicha quyidagi kanallar orqali bevosita bog‘lanishingiz mumkin.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+
+            <!-- Telegram -->
+            <a href="https://t.me/m1saidbek" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:-translate-y-1 transition-all duration-card-hover ease-card-hover">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                  <span class="material-symbols-outlined">send</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Telegram</h3>
+                  <p data-design-text-token="mono-sm" class="font-label text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">@m1saidbek</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline dark:text-dark-outline group-hover:text-sapphire-glow group-hover:translate-x-1 transition-all duration-state-change">arrow_outward</span>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://instagram.com/mirsadbek.x" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:-translate-y-1 transition-all duration-card-hover ease-card-hover">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                  <span class="material-symbols-outlined">photo_camera</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Instagram</h3>
+                  <p data-design-text-token="mono-sm" class="font-label text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">@mirsadbek.x</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline dark:text-dark-outline group-hover:text-sapphire-glow group-hover:translate-x-1 transition-all duration-state-change">arrow_outward</span>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:turgunovmirsaidbek010@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:-translate-y-1 transition-all duration-card-hover ease-card-hover">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow group-hover:scale-110 group-hover:border-sapphire-glow/60 transition-all duration-card-hover ease-card-hover">
+                  <span class="material-symbols-outlined">mail</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="title-md" data-i18n="contact.emailLabel" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Elektron pochta</h3>
+                  <p data-design-text-token="mono-sm" class="font-label text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">turgunovmirsaidbek010@gmail.com</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline dark:text-dark-outline group-hover:text-sapphire-glow group-hover:translate-x-1 transition-all duration-state-change">arrow_outward</span>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/998976741114" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:-translate-y-1 transition-all duration-card-hover ease-card-hover">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow">
+                  <span class="material-symbols-outlined">chat</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">WhatsApp</h3>
+                  <p data-design-text-token="mono-sm" class="font-label text-mono-sm tabular-nums text-light-on-surface-variant dark:text-dark-on-surface-variant">+998 97 674 11 14</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline dark:text-dark-outline group-hover:text-sapphire-glow group-hover:translate-x-1 transition-all duration-state-change">arrow_outward</span>
+            </a>
+
+            <!-- Phone Number -->
+            <a href="tel:+998976741114" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group flex items-center justify-between gap-gutter-md p-gutter-lg rounded-lg bg-light-surface-container dark:bg-sapphire-card/60 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline-variant hover:border-sapphire-glow hover:-translate-y-1 transition-all duration-card-hover ease-card-hover">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-12 h-12 rounded-md bg-light-primary-container/15 dark:bg-sapphire-accent/20 border border-sapphire-glow/30 flex items-center justify-center text-light-primary dark:text-sapphire-glow">
+                  <span class="material-symbols-outlined">call</span>
+                </div>
+                <div>
+                  <h3 data-design-text-token="title-md" data-i18n="contact.phoneLabel" class="font-title text-title-md text-light-on-surface dark:text-sapphire-ice">Telefon raqam</h3>
+                  <p data-design-text-token="mono-sm" class="font-label text-mono-sm tabular-nums text-light-on-surface-variant dark:text-dark-on-surface-variant">+998 97 674 11 14</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-light-outline dark:text-dark-outline group-hover:text-sapphire-glow group-hover:translate-x-1 transition-all duration-state-change">arrow_outward</span>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 10. FOOTER -->
+    <footer class="relative z-10 border-t border-light-outline-variant/60 dark:border-dark-outline-variant/50 bg-light-surface-container-low dark:bg-sapphire-deep pt-gutter-xl pb-24 md:pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs max-w-sm">
+            <span class="font-headline text-title-lg text-light-on-surface dark:text-sapphire-ice">MIRSAIDBEK</span>
+            <p data-i18n="footer.desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              Web Developer, Frontend Developer va raqamli yechimlar bo‘yicha shaxsiy portfolio.
+            </p>
+          </div>
+
+          <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#home" data-i18n="nav.home" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors">Bosh sahifa</a>
+            <a href="#projects" data-i18n="nav.projects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors">Loyihalar</a>
+            <a href="#technologies" data-i18n="nav.technologies" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors">Texnologiyalar</a>
+            <a href="#services" data-i18n="nav.services" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors">Xizmatlar</a>
+            <a href="#contact" data-i18n="nav.contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-sapphire-glow transition-colors">Aloqa</a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm">
+            <a href="https://t.me/m1saidbek" target="_blank" rel="noopener noreferrer" aria-label="Telegram" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-sapphire-card/70 border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-on-surface dark:text-sapphire-ice hover:border-sapphire-glow hover:text-sapphire-glow transition-colors">
+              <span class="material-symbols-outlined text-title-md">send</span>
+            </a>
+            <a href="https://instagram.com/mirsadbek.x" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-sapphire-card/70 border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-on-surface dark:text-sapphire-ice hover:border-sapphire-glow hover:text-sapphire-glow transition-colors">
+              <span class="material-symbols-outlined text-title-md">photo_camera</span>
+            </a>
+            <a href="https://github.com/mirsaidbek" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-10 h-10 rounded-md bg-light-surface-container dark:bg-sapphire-card/70 border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-on-surface dark:text-sapphire-ice hover:border-sapphire-glow hover:text-sapphire-glow transition-colors">
+              <span class="material-symbols-outlined text-title-md">code</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md border-t border-light-outline-variant/40 dark:border-dark-outline-variant/40 flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span data-i18n="footer.rights" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">© 2026 MIRSAIDBEK. Barcha huquqlar himoyalangan.</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-sapphire-glow/80">Royal Sapphire Edition</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back-to-Top Button -->
+    <button id="back-to-top" data-component-id="button-fab" data-component-type="button" data-component-variant="fab" type="button" aria-label="Back to top" class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary shadow-xl shadow-sapphire-accent/35 flex items-center justify-center opacity-0 pointer-events-none translate-y-4 hover:bg-sapphire-glow transition-all duration-surface-enter ease-surface-enter focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sapphire-glow">
+      <span class="material-symbols-outlined">arrow_upward</span>
+    </button>
+
+  </div>
+
+  <script>
+    (function () {
+      const translations = {
+        uz: {
+          "nav.home": "Bosh sahifa",
+          "nav.projects": "Loyihalar",
+          "nav.technologies": "Texnologiyalar",
+          "nav.services": "Xizmatlar",
+          "nav.contact": "Aloqa",
+          "hero.role": "WEB DEVELOPER & FRONTEND DEVELOPER",
+          "hero.status": "Loyihalar uchun ochiq",
+          "hero.intro": "Salom, men Mirsaidbek Turgunov",
+          "hero.heading": "Mirsaidbek Turgunov",
+          "hero.description": "Zamonaviy web-saytlar, Telegram botlar va raqamli yechimlar yarataman.",
+          "hero.ctaProjects": "Loyihalarimni ko‘rish",
+          "hero.ctaContact": "Bog‘lanish",
+          "about.eyebrow": "SHAXSIY BREND",
+          "about.title": "Men haqimda",
+          "about.p1": "Men Mirsaidbek — zamonaviy raqamli mahsulotlar va interfeyslar yaratishga ixtisoslashgan Web va Frontend dasturchiman. Har bir loyihada toza kod, estetik aniqlik va biznes maqsadlariga xizmat qiluvchi funksionallikni birlashtiraman.",
+          "about.p2": "Frontend ishlanmalar bilan bir qatorda, korporativ hujjatlar, tahliliy jadvallar, taqdimotlar, Telegram botlar hamda kompyuter va raqamli xizmatlar orqali mijozlarning kundalik va biznes jarayonlarini soddalashtiraman.",
+          "about.pillar1Title": "Frontend",
+          "about.pillar1Desc": "Tezkor va moslashuvchan UI",
+          "about.pillar2Title": "Avtomatlashtirish",
+          "about.pillar2Desc": "Telegram bot va tizimlar",
+          "about.pillar3Title": "Raqamli xizmat",
+          "about.pillar3Desc": "Hujjat, jadval va taqdimotlar",
+          "projects.eyebrow": "PORTFOLIO NAMUNALARI",
+          "projects.title": "Loyihalarim",
+          "projects.subtitle": "Biznes va foydalanuvchilar uchun mo‘ljallangan zamonaviy web-saytlar, botlar va raqamli interfeys namunalari.",
+          "projects.liveDemo": "Live Demo",
+          "projects.p1.title": "SapphirePay Analytics",
+          "projects.p1.desc": "Moliyaviy ko‘rsatkichlar va tranzaksiyalarni real vaqtda kuzatuvchi zamonaviy tahliliy boshqaruv paneli.",
+          "projects.p2.title": "UzBot E-Commerce",
+          "projects.p2.desc": "Buyurtmalarni avtomatik qabul qilish va mijozlar bilan ishlash uchun ko‘p tilli Telegram bot tizimi.",
+          "projects.p3.title": "NovaCloud SaaS",
+          "projects.p3.desc": "Yuqori konversiyali mahsulot taqdimoti va barcha qurilmalarga moslashuvchi zamonaviy korporativ sayt.",
+          "projects.p4.title": "BilimHub LMS",
+          "projects.p4.desc": "Video darslar, test modullari va o‘quvchilar reytingini o‘z ichiga olgan interaktiv ta’lim platformasi.",
+          "projects.p5.title": "Executive Docs & Decks",
+          "projects.p5.desc": "Korporativ hisobotlar, avtomatlashtirilgan Excel jadvallari va investorlar uchun taqdimotlar to‘plami.",
+          "projects.p6.title": "BandlikPro Booking",
+          "projects.p6.desc": "Xizmat ko‘rsatish markazlari uchun onlayn navbat, taqvim va eslatmalar bilan jihozlangan bron qilish tizimi.",
+          "tech.eyebrow": "TEXNOLOGIK STEK",
+          "tech.title": "Texnologiyalar",
+          "tech.subtitle": "Loyihalarni tezkor, ishonchli va estetik jihatdan mukammal darajada amalga oshirishda foydalaniladigan asosiy vositalar.",
+          "tech.vibeDesc": "— Tezkor AI yordamida prototiplash va ishlab chiqish",
+          "services.eyebrow": "PROFESSIONAL XIZMATLAR",
+          "services.title": "Mening xizmatlarim",
+          "services.s1.title": "Web-saytlar yaratish",
+          "services.s1.desc": "Zamonaviy dizayn, tezkor ishlash va barcha qurilmalarga moslashuvchan landing, korporativ hamda web-ilovalarni ishlab chiqish.",
+          "services.s2.title": "Word hujjatlar va hisobotlar",
+          "services.s2.desc": "Rasmiy xatlar, shartnomalar, tahliliy hisobotlar va yuqori standartdagi formatlangan Word hujjatlarini tayyorlash.",
+          "services.s3.title": "Excel jadvallar va hisobotlar",
+          "services.s3.desc": "Murakkab formulalar, moliyaviy modellar, avtomatlashtirilgan hisobot jadvallari va tahliliy dashboardlar yaratish.",
+          "services.s4.title": "Professional taqdimotlar",
+          "services.s4.desc": "Biznes, startap va himoya loyihalari uchun vizual jihatdan ta’sirchan, zamonaviy slayd-taqdimotlar ishlab chiqish.",
+          "services.s5.title": "Telegram botlar yaratish",
+          "services.s5.desc": "Savdo, buyurtma qabul qilish, ma’lumot almashish va biznes jarayonlarini avtomatlashtiruvchi aqlli Telegram botlar.",
+          "services.s6.title": "Kompyuter va raqamli xizmatlar",
+          "services.s6.desc": "Dasturiy ta’minotni sozlash, tizimlarni optimallashtirish, texnik maslahatlar va individual raqamli yechimlar.",
+          "contact.eyebrow": "ALOQA",
+          "contact.title": "Keling, birgalikda ishlaymiz",
+          "contact.subtitle": "Yangi loyiha, hamkorlik yoki raqamli xizmatlar bo‘yicha quyidagi kanallar orqali bevosita bog‘lanishingiz mumkin.",
+          "contact.emailLabel": "Elektron pochta",
+          "contact.phoneLabel": "Telefon raqam",
+          "footer.desc": "Web Developer, Frontend Developer va raqamli yechimlar bo‘yicha shaxsiy portfolio.",
+          "footer.rights": "© 2026 MIRSAIDBEK. Barcha huquqlar himoyalangan."
+        },
+        ru: {
+          "nav.home": "Главная",
+          "nav.projects": "Проекты",
+          "nav.technologies": "Технологии",
+          "nav.services": "Услуги",
+          "nav.contact": "Контакты",
+          "hero.role": "WEB DEVELOPER & FRONTEND DEVELOPER",
+          "hero.status": "Открыт для проектов",
+          "hero.intro": "Привет, я Мирсаидбек",
+          "hero.heading": "Mirsaidbek Turgunov",
+          "hero.description": "Создаю современные веб-сайты, Telegram-боты и эффективные цифровые решения.",
+          "hero.ctaProjects": "Смотреть проекты",
+          "hero.ctaContact": "Связаться",
+          "about.eyebrow": "ЛИЧНЫЙ БРЕНД",
+          "about.title": "Обо мне",
+          "about.p1": "Я Мирсаидбек — Web и Frontend-разработчик, специализирующийся на создании современных цифровых продуктов и интерфейсов. В каждом проекте объединяю чистый код, эстетическую точность и функциональность для бизнеса.",
+          "about.p2": "Помимо фронтенд-разработки, помогаю клиентам с деловыми документами, аналитическими таблицами, презентациями, Telegram-ботами и компьютерными цифровыми услугами.",
+          "about.pillar1Title": "Frontend",
+          "about.pillar1Desc": "Быстрый и адаптивный UI",
+          "about.pillar2Title": "Автоматизация",
+          "about.pillar2Desc": "Telegram-боты и системы",
+          "about.pillar3Title": "Цифровой сервис",
+          "about.pillar3Desc": "Документы, таблицы и слайды",
+          "projects.eyebrow": "ПРИМЕРЫ РАБОТ",
+          "projects.title": "Мои проекты",
+          "projects.subtitle": "Современные веб-сайты, боты и концепты цифровых интерфейсов, созданные для бизнеса и пользователей.",
+          "projects.liveDemo": "Live Demo",
+          "projects.p1.title": "SapphirePay Analytics",
+          "projects.p1.desc": "Современная аналитическая панель для отслеживания финансовых метрик и транзакций в реальном времени.",
+          "projects.p2.title": "UzBot E-Commerce",
+          "projects.p2.desc": "Мультиязычный Telegram-бот для автоматического приёма заказов и работы с клиентами.",
+          "projects.p3.title": "NovaCloud SaaS",
+          "projects.p3.desc": "Корпоративный сайт с высокой конверсией и полной адаптацией под любые экраны.",
+          "projects.p4.title": "BilimHub LMS",
+          "projects.p4.desc": "Интерактивная образовательная платформа с видеоуроками, тестами и рейтингом студентов.",
+          "projects.p5.title": "Executive Docs & Decks",
+          "projects.p5.desc": "Корпоративные отчёты, автоматизированные таблицы Excel и презентации для инвесторов.",
+          "projects.p6.title": "BandlikPro Booking",
+          "projects.p6.desc": "Система онлайн-бронирования и записи для сервисных центров с календарём и уведомлениями.",
+          "tech.eyebrow": "ТЕХНОЛОГИЧЕСКИЙ СТЕК",
+          "tech.title": "Технологии",
+          "tech.subtitle": "Ключевые инструменты, которые я использую для быстрой, надёжной и эстетичной реализации проектов.",
+          "tech.vibeDesc": "— Быстрое AI-прототипирование и разработка",
+          "services.eyebrow": "ПРОФЕССИОНАЛЬНЫЕ УСЛУГИ",
+          "services.title": "Мои услуги",
+          "services.s1.title": "Разработка веб-сайтов",
+          "services.s1.desc": "Создание быстрых, адаптивных лендингов, корпоративных сайтов и веб-приложений с современным UI/UX.",
+          "services.s2.title": "Документы и отчёты Word",
+          "services.s2.desc": "Подготовка официальных писем, договоров, аналитических отчётов и идеально отформатированных документов Word.",
+          "services.s3.title": "Таблицы и отчёты Excel",
+          "services.s3.desc": "Сложные формулы, финансовые модели, автоматизированные таблицы и аналитические дашборды в Excel.",
+          "services.s4.title": "Профессиональные презентации",
+          "services.s4.desc": "Разработка выразительных и структурированных слайд-презентаций для бизнеса, стартапов и выступлений.",
+          "services.s5.title": "Разработка Telegram-ботов",
+          "services.s5.desc": "Умные боты для продаж, приёма заявок, уведомлений и автоматизации рабочих процессов в Telegram.",
+          "services.s6.title": "Компьютерные и цифровые услуги",
+          "services.s6.desc": "Настройка ПО, оптимизация систем, технические консультации и индивидуальные цифровые решения.",
+          "contact.eyebrow": "КОНТАКТЫ",
+          "contact.title": "Давайте работать вместе",
+          "contact.subtitle": "Свяжитесь со мной напрямую через любой удобный канал для обсуждения нового проекта или сотрудничества.",
+          "contact.emailLabel": "Электронная почта",
+          "contact.phoneLabel": "Номер телефона",
+          "footer.desc": "Персональное портфолио Web Developer, Frontend Developer и специалиста по цифровым решениям.",
+          "footer.rights": "© 2026 MIRSAIDBEK. Все права защищены."
+        },
+        en: {
+          "nav.home": "Home",
+          "nav.projects": "Projects",
+          "nav.technologies": "Technologies",
+          "nav.services": "Services",
+          "nav.contact": "Contact",
+          "hero.role": "WEB DEVELOPER & FRONTEND DEVELOPER",
+          "hero.status": "Available for projects",
+          "hero.intro": "Hi, I am Mirsaidbek",
+          "hero.heading": "Mirsaidbek Turgunov",
+          "hero.description": "I build modern websites, Telegram bots, and tailored digital solutions.",
+          "hero.ctaProjects": "View My Projects",
+          "hero.ctaContact": "Contact Me",
+          "about.eyebrow": "PERSONAL BRAND",
+          "about.title": "About Me",
+          "about.p1": "I am Mirsaidbek — a Web and Frontend Developer focused on crafting modern digital products and interfaces. In every project, I combine clean code, visual precision, and business-driven functionality.",
+          "about.p2": "Alongside frontend development, I help clients streamline daily and business workflows through structured documents, analytical spreadsheets, presentations, Telegram bots, and digital services.",
+          "about.pillar1Title": "Frontend",
+          "about.pillar1Desc": "Fast, responsive interfaces",
+          "about.pillar2Title": "Automation",
+          "about.pillar2Desc": "Telegram bots & workflows",
+          "about.pillar3Title": "Digital Services",
+          "about.pillar3Desc": "Docs, sheets & presentations",
+          "projects.eyebrow": "SELECTED CONCEPTS",
+          "projects.title": "My Projects",
+          "projects.subtitle": "Modern websites, automated bots, and digital interface concepts crafted for businesses and users.",
+          "projects.liveDemo": "Live Demo",
+          "projects.p1.title": "SapphirePay Analytics",
+          "projects.p1.desc": "Real-time financial analytics dashboard tracking key metrics, revenue trends, and transactions.",
+          "projects.p2.title": "UzBot E-Commerce",
+          "projects.p2.desc": "Multilingual Telegram commerce bot automating order intake, payments, and client support.",
+          "projects.p3.title": "NovaCloud SaaS",
+          "projects.p3.desc": "High-converting SaaS landing page with responsive layout architecture and clean typography.",
+          "projects.p4.title": "BilimHub LMS",
+          "projects.p4.desc": "Interactive online learning platform featuring video modules, quizzes, and student progress.",
+          "projects.p5.title": "Executive Docs & Decks",
+          "projects.p5.desc": "Executive business reports, automated Excel workbooks, and investor-ready presentation decks.",
+          "projects.p6.title": "BandlikPro Booking",
+          "projects.p6.desc": "Online appointment and scheduling web app for service centers with calendar and reminders.",
+          "tech.eyebrow": "TECH STACK",
+          "tech.title": "Technologies",
+          "tech.subtitle": "Core tools and technologies I rely on to deliver fast, reliable, and visually refined digital products.",
+          "tech.vibeDesc": "— Rapid AI-assisted prototyping and development",
+          "services.eyebrow": "WHAT I OFFER",
+          "services.title": "My Services",
+          "services.s1.title": "Website Development",
+          "services.s1.desc": "Modern, responsive, high-speed landing pages, corporate websites, and frontend web applications.",
+          "services.s2.title": "Word Documents & Reports",
+          "services.s2.desc": "Official letters, contracts, analytical reports, and cleanly formatted Word documentation.",
+          "services.s3.title": "Excel Tables & Reports",
+          "services.s3.desc": "Formula-driven Excel workbooks, financial models, automated reporting sheets, and dashboards.",
+          "services.s4.title": "Professional Presentations",
+          "services.s4.desc": "Visually compelling slide decks for startups, business pitches, and executive showcases.",
+          "services.s5.title": "Telegram Bot Development",
+          "services.s5.desc": "Custom Telegram bots for e-commerce, booking automation, notifications, and business workflows.",
+          "services.s6.title": "Other Computer & Digital Services",
+          "services.s6.desc": "Software setup, system optimization, technical consulting, and tailored digital solutions.",
+          "contact.eyebrow": "CONTACT",
+          "contact.title": "Let's Work Together",
+          "contact.subtitle": "Reach out directly through any of the channels below to discuss a new project or collaboration.",
+          "contact.emailLabel": "Email",
+          "contact.phoneLabel": "Phone Number",
+          "footer.desc": "Personal portfolio of Mirsaidbek — Web Developer, Frontend Developer, and Digital Solutions Creator.",
+          "footer.rights": "© 2026 MIRSAIDBEK. All rights reserved."
+        }
+      };
+
+      const htmlEl = document.documentElement;
+      const siteHeader = document.getElementById('site-header');
+      const heroSection = document.getElementById('home');
+      const heroSpotlight = document.getElementById('hero-spotlight');
+      const langButtons = document.querySelectorAll('.lang-btn');
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+      const mobileNav = document.getElementById('mobile-nav');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+      const backToTopBtn = document.getElementById('back-to-top');
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function applyLanguage(lang) {
+        const dict = translations[lang] || translations.uz;
+        htmlEl.setAttribute('lang', lang);
+        document.querySelectorAll('[data-i18n]').forEach(function (el) {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) {
+            el.textContent = dict[key];
+          }
+        });
+
+        langButtons.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-lang-btn') === lang;
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          if (isActive) {
+            btn.className = 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm transition-all duration-state-change active:scale-95 bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary';
+          } else {
+            btn.className = 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm transition-all duration-state-change active:scale-95 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-sapphire-ice';
+          }
+        });
+
+        try {
+          localStorage.setItem('mirsaidbek_lang', lang);
+        } catch (e) {}
+      }
+
+      function applyTheme(isDark) {
+        if (isDark) {
+          htmlEl.classList.add('dark');
+          themeIcon.textContent = 'light_mode';
+        } else {
+          htmlEl.classList.remove('dark');
+          themeIcon.textContent = 'dark_mode';
+        }
+        if (!prefersReducedMotion) {
+          themeIcon.classList.add('rotate-180');
+          window.setTimeout(function () {
+            themeIcon.classList.remove('rotate-180');
+          }, 300);
+        }
+        try {
+          localStorage.setItem('mirsaidbek_theme', isDark ? 'dark' : 'light');
+        } catch (e) {}
+      }
+
+      langButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLanguage(btn.getAttribute('data-lang-btn'));
+        });
+      });
+
+      themeToggle.addEventListener('click', function () {
+        applyTheme(!htmlEl.classList.contains('dark'));
+      });
+
+      mobileMenuBtn.addEventListener('click', function () {
+        const isHidden = mobileNav.classList.contains('hidden');
+        if (isHidden) {
+          mobileNav.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+          mobileMenuIcon.textContent = 'close';
+        } else {
+          mobileNav.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          mobileMenuIcon.textContent = 'menu';
+        }
+      });
+
+      mobileNavLinks.forEach(function (link) {
+        link.addEventListener('click', function () {
+          mobileNav.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          mobileMenuIcon.textContent = 'menu';
+        });
+      });
+
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 24) {
+          siteHeader.classList.add('shadow-xl', 'shadow-sapphire-deep/35');
+        } else {
+          siteHeader.classList.remove('shadow-xl', 'shadow-sapphire-deep/35');
+        }
+
+        if (window.scrollY > 360) {
+          backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+        } else {
+          backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+        }
+      }, { passive: true });
+
+      backToTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      if (!prefersReducedMotion && heroSection && heroSpotlight) {
+        let spotlightRaf = null;
+        heroSection.addEventListener('pointermove', function (e) {
+          if (e.pointerType !== 'mouse') return;
+          const rect = heroSection.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          if (spotlightRaf) window.cancelAnimationFrame(spotlightRaf);
+          spotlightRaf = window.requestAnimationFrame(function () {
+            heroSpotlight.style.transform = 'translate3d(' + x + 'px, ' + y + 'px, 0)';
+            heroSpotlight.style.opacity = '1';
+          });
+        }, { passive: true });
+        heroSection.addEventListener('pointerleave', function () {
+          heroSpotlight.style.opacity = '0';
+        });
+      }
+
+      if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+        window.addEventListener('scroll', function initScrollReveal() {
+          const revealEls = document.querySelectorAll('.reveal');
+          const pending = [];
+          revealEls.forEach(function (el) {
+            const rect = el.getBoundingClientRect();
+            if (rect.top > window.innerHeight * 0.92) {
+              el.classList.add('reveal-pending');
+              pending.push(el);
+            }
+          });
+          if (pending.length === 0) return;
+          const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.08 });
+          pending.forEach(function (el) { observer.observe(el); });
+        }, { once: true, passive: true });
+      }
+
+      try {
+        const savedLang = localStorage.getItem('mirsaidbek_lang');
+        if (savedLang && translations[savedLang]) {
+          applyLanguage(savedLang);
+        }
+        const savedTheme = localStorage.getItem('mirsaidbek_theme');
+        if (savedTheme === 'light') {
+          applyTheme(false);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <script>
+  /* Qo'shimcha animatsiyalar — mavjud kodga tegmaydi */
+  (function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var fine = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+    // 1) Scroll progress
+    var bar = document.getElementById('scroll-progress');
+    function onScroll() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      var p = h > 0 ? Math.min(1, window.scrollY / h) : 0;
+      if (bar) bar.style.transform = 'scaleX(' + p + ')';
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    onScroll();
+
+    if (reduce) return;
+
+    // 2) Kartalar ketma-ket paydo bo'lishi
+    var groups = [
+      '#about .grid > div',
+      '#projects article',
+      '#services article',
+      '#contact .grid > a',
+      '#technologies .marquee-wrapper'
+    ];
+    var items = [];
+    groups.forEach(function (sel) {
+      document.querySelectorAll(sel).forEach(function (el, i) {
+        el.classList.add('st-item');
+        el.style.setProperty('--st-delay', ((i % 3) * 110) + 'ms');
+        items.push(el);
+      });
+    });
+    var stIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('st-in'); stIO.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    items.forEach(function (el) {
+      if (el.getBoundingClientRect().top > window.innerHeight * 0.95) {
+        el.classList.add('st-pending'); stIO.observe(el);
+      }
+    });
+
+    // 3) Sarlavha chizig'i
+    var titles = document.querySelectorAll('main h2');
+    var tlIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('tl-in'); tlIO.unobserve(e.target); }
+      });
+    }, { threshold: 0.6 });
+    titles.forEach(function (h) { h.classList.add('title-line'); tlIO.observe(h); });
+
+    // 4) Tugmalarda shimmer
+    document.querySelectorAll('[data-component-variant="primary"], #projects footer a:first-child').forEach(function (b) {
+      b.classList.add('shine');
+    });
+
+    // 5) Ikonkalar suzishi + status nuqtasi pulsi
+    document.querySelectorAll('#services article .material-symbols-outlined, #contact a .material-symbols-outlined:first-child').forEach(function (ic, i) {
+      var box = ic.parentElement;
+      if (box && box.classList.contains('w-12')) {
+        box.classList.add('icon-bob');
+        box.style.setProperty('--bob-delay', (-(i % 6) * 0.5) + 's');
+      }
+    });
+    var statusDot = document.querySelector('#home span.w-2.h-2.rounded-full');
+    if (statusDot) statusDot.classList.add('dot-pulse');
+
+    // 6) Hero ismidagi gradient yaltirash (faqat dark rejimdagi matn rangini buzmaslik uchun yengil)
+    // (h1 matni tarjima bilan almashadi, shuning uchun faqat klass qo'shamiz)
+    var h1 = document.querySelector('#home h1');
+    if (h1) h1.classList.add('hero-name-sweep');
+
+    // 7) 3D tilt (faqat sichqoncha)
+    if (fine) {
+      document.querySelectorAll('#projects article, #services article').forEach(function (card) {
+        card.classList.add('tilt-card');
+        card.addEventListener('pointermove', function (e) {
+          var r = card.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          card.classList.remove('tilt-reset'); card.classList.add('tilting');
+          card.style.transform = 'perspective(900px) rotateX(' + (-y * 6).toFixed(2) + 'deg) rotateY(' + (x * 8).toFixed(2) + 'deg) translateY(-4px)';
+        });
+        card.addEventListener('pointerleave', function () {
+          card.classList.remove('tilting'); card.classList.add('tilt-reset');
+          card.style.transform = '';
+        });
+      });
+
+      // 8) Portret parallax
+      var hero = document.getElementById('home');
+      var portrait = document.querySelector('.hero-portrait-enter'); portrait = portrait && portrait.parentElement;
+      if (hero && portrait) {
+        portrait.id = 'hero-portrait-wrap';
+        hero.addEventListener('pointermove', function (e) {
+          var r = hero.getBoundingClientRect();
+          var x = (e.clientX - r.left) / r.width - 0.5;
+          var y = (e.clientY - r.top) / r.height - 0.5;
+          portrait.style.transform = 'translate3d(' + (x * -14).toFixed(1) + 'px,' + (y * -10).toFixed(1) + 'px,0)';
+        }, { passive: true });
+        hero.addEventListener('pointerleave', function () { portrait.style.transform = ''; });
+      }
+    }
+
+    // 9) Menyuda faol bo'limni belgilash
+    var links = {};
+    document.querySelectorAll('nav[aria-label="Primary Navigation"] .nav-link').forEach(function (a) {
+      links[a.getAttribute('href')] = a;
+    });
+    var secIO = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        Object.keys(links).forEach(function (k) { links[k].classList.remove('is-active'); });
+        var l = links['#' + e.target.id]; if (l) l.classList.add('is-active');
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['home', 'projects', 'technologies', 'services', 'contact'].forEach(function (id) {
+      var el = document.getElementById(id); if (el) secIO.observe(el);
+    });
+  })();
+  </script>
+</body></html>
